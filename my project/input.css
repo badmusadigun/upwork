@@ -312,10 +312,10 @@ header{
     linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)),
     url("../first image.jpg") center 45% / cover no-repeat;
   border-radius:20px;
-  /* padding:80px 6%; */
+ 
   display:flex;
   /* background-size: cover; */
-  /* background-position: center; */
+  
   align-items:center;
   padding-top: 400px;
   margin: 15px;
@@ -443,6 +443,9 @@ header{
 @media (max-width:768px){
   .sectionone{
     padding:60px 5%;
+  background-size: cover; 
+
+
   }
 
   .hero-content h1{
@@ -534,9 +537,7 @@ background-color: #ffffff;
     grid-template-columns: repeat(3, 1fr);
     /* display: flex; */
   }
-.box{
 
-}
 
 
 
@@ -554,10 +555,7 @@ background-color: #ffffff;
 
     grid-template-columns: repeat(2, 1fr);
   }
-  .box{
-    /* display: flex; */
-    /* flex-wrap: nowrap; */
-  }
+  
 }
 
 
@@ -886,13 +884,7 @@ color: rgb(24, 24, 24);
 }
 
 /* RIGHT SIDE (your chart container) */
-.right-box{
-  /* flex: 1; */
-  /* min-width: 310px; */
-  /* display: flex; */
-  /* justify-content: center; */
-  /* align-items: center; */
-}
+
 
 /* RESPONSIVENESS */
 @media (max-width: 920px) {
@@ -925,9 +917,7 @@ color: rgb(24, 24, 24);
     width: 100%;
   }
 
-.left-box p{
-  /* font-size: 30px; */
-}
+
 
 
   .input-box input{
@@ -939,10 +929,7 @@ color: rgb(24, 24, 24);
 }
 
 @media (max-width:320px) {
-  .section-four{
-    /* width: 100%; */
-   /* max-width: 100%; */
-  }
+ 
 }
 
 
@@ -1405,6 +1392,7 @@ color: rgb(24, 24, 24);
 
 .footer-links a:hover {
   color: #fff;
+  
 }
 
 /* MOBILE DROPDOWN */
